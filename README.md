@@ -10,7 +10,7 @@
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Key Features](#key-features)
@@ -27,7 +27,7 @@
 - [Contributing](#contributing)
 - [License](#license)
 - [Acknowledgements](#acknowledgements)
-- [Author](#author)
+- [Authors](#authors)
 
 ---
 
@@ -46,13 +46,13 @@ The system fuses **two independently trained ML models** — a CNN-based imaging
 
 ## Key Features
 
-- 🧠 **Dual-model architecture** — a CNN (e.g. EfficientNet/ResNet) for imaging risk, and a gradient-boosted model (XGBoost/LightGBM) for clinical/tabular risk, trained and validated independently.
-- 🔗 **Late-fusion risk scoring** — both model outputs are combined into a single, calibrated 0–1 risk score.
-- 🔍 **Built-in explainability** — SHAP value plots for clinical features and Grad-CAM heatmaps for imaging, generated per prediction, not as an afterthought.
-- ☁️ **Cloud-native deployment** — trained artifacts are packaged and deployed via AWS (SageMaker, S3, API Gateway, Cognito, DynamoDB, SNS, CloudWatch) — see [Architecture](#system-architecture).
-- 📓 **Reproducible training** — full training/validation/testing pipeline runs end-to-end in a Kaggle notebook, so results can be reproduced without local GPU setup.
-- 🌐 **End-user application** — a simple web/mobile interface for uploading an image + clinical form and receiving a risk score with explanation.
-- 📊 **Monitoring by design** — logging, metrics, and alarms are part of the architecture from day one, not bolted on later.
+- **Dual-model architecture** — a CNN (e.g. EfficientNet/ResNet) for imaging risk, and a gradient-boosted model (XGBoost/LightGBM) for clinical/tabular risk, trained and validated independently.
+- **Late-fusion risk scoring** — both model outputs are combined into a single, calibrated 0–1 risk score.
+- **Built-in explainability** — SHAP value plots for clinical features and Grad-CAM heatmaps for imaging, generated per prediction, not as an afterthought.
+- **Cloud-native deployment** — trained artifacts are packaged and deployed via AWS (SageMaker, S3, API Gateway, Cognito, DynamoDB, SNS, CloudWatch) — see [Architecture](#system-architecture).
+- **Reproducible training** — full training/validation/testing pipeline runs end-to-end in a Kaggle notebook, so results can be reproduced without local GPU setup.
+- **End-user application** — a simple web/mobile interface for uploading an image + clinical form and receiving a risk score with explanation.
+- **Monitoring by design** — logging, metrics, and alarms are part of the architecture from day one, not bolted on later.
 
 ---
 
@@ -71,7 +71,7 @@ User → API Gateway (+ Cognito auth) → S3 (raw data)
      → CloudWatch + CloudTrail (monitoring, logging, audit)
 ```
 
-📎 *See `/docs/architecture-aws.png`*
+*See `/docs/architecture-aws.png`*
 
 ### 2. Complete System Workflow
 Shows the full project lifecycle — from local development to a live user-facing prediction.
@@ -83,7 +83,7 @@ Local dataset + code → Kaggle (train/test Model 1 & Model 2)
      → Web / Mobile Application (upload → predict → explain)
 ```
 
-📎 *See `/docs/architecture-system.png`*
+*See `/docs/architecture-system.png`*
 
 > Both diagrams are included under `/docs`. Replace the placeholder paths above with your actual exported PNG/SVG files once added to the repo.
 
@@ -293,11 +293,13 @@ This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-## Author
+## Authors
 
-**Pranav**  
-Final-year B.Tech Information Technology, VIT Vellore  
-📧 _[your email]_ | 🔗 _[LinkedIn]_ | 🔗 _[Portfolio]_
+- **Pranav**
+- **Sarvesh**
+- **Sailesh**
+
+Final-year B.Tech Information Technology, VIT Vellore
 
 ---
 
